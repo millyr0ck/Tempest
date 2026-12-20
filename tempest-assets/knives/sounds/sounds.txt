@@ -1,0 +1,28 @@
+csgo_knife.deploy 0.4 0.4 100 100 knife_deploy1
+csgo_knife.hit 1 1 100 100 knife_hit1 knife_hit2 knife_hit3 knife_hit4
+csgo_knife.hitwall 1 1 100 100 knife_hit_01 knife_hit_02 knife_hit_03 knife_hit_04 knife_hit_05
+csgo_knife.slash 0.5 1 97 105 knife_slash1 knife_slash2
+csgo_knife.stab 1 1 100 100 knife_stab
+csgo_butterflyknife.backstab01 0.4 0.4 100 100 bknife_backstab01
+csgo_butterflyknife.backstab02 0.4 0.4 100 100 bknife_backstab02
+csgo_butterflyknife.draw01 0.6 0.6 100 100 bknife_draw01
+csgo_butterflyknife.draw02 0.6 0.6 100 100 bknife_draw02
+csgo_butterflyknife.look01_a 0.4 0.4 100 100 bknife_look01_a
+csgo_butterflyknife.look01_b 0.4 0.4 100 100 bknife_look01_b
+csgo_butterflyknife.look02_a 0.4 0.4 100 100 bknife_look02_a
+csgo_butterflyknife.look02_b 0.4 0.4 100 100 bknife_look02_b
+csgo_butterflyknife.look03_a 0.4 0.4 100 100 bknife_look03_a
+csgo_butterflyknife.look03_b 0.4 0.4 100 100 bknife_look03_b
+csgo_knifefalchion.inspect 1 1 100 100 knife_falchion_inspect
+csgo_knifefalchion.draw 0.4 0.9 97 105 knife_falchion_draw
+csgo_knifefalchion.catch 0.3 0.7 97 105 knife_falchion_catch
+csgo_weapon.weaponmove1 0.15 0.15 100 100 movement1
+csgo_weapon.weaponmove2 0.15 0.15 100 100 movement2
+csgo_weapon.weaponmove3 0.15 0.15 100 100 movement3
+csgo_knifepush.attack1heavy 0.1 0.2 98 105 knife_push_attack1_heavy_01 knife_push_attack1_heavy_02 knife_push_attack1_heavy_03 knife_push_attack1_heavy_04
+csgo_knifepush.lookatstart 0.2 0.2 100 100 knife_push_lookat_start
+csgo_knifepush.lookatend 0.2 0.2 100 100 knife_push_lookat_end
+csgo_knifepush.draw 0.3 0.3 100 100 knife_push_draw
+knifebowie.draw 0.7 0.8 99 100 knife_bowie_draw
+knifebowie.lookatstart 0.2 0.2 99 100 knife_bowie_inspect_start
+knifebowie.lookatend 0.2 0.3 99 101 knife_bowie_inspect_end

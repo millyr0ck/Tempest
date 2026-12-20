@@ -1,0 +1,8 @@
+container_weapon_fall 0.5 0.5 100 100 case_drop_01
+container_weapon_open 0.5 0.5 100 100 case_unlock_01
+container_weapon_ticker 0.2 0.2 100 100 csgo_ui_crate_item_scroll
+reveal_3 0.3 0.3 100 100 case_reveal_rare_01
+reveal_4 0.2 0.2 100 100 case_reveal_mythical_01
+reveal_5 0.3 0.3 100 100 case_reveal_legendary_01
+reveal_6 0.3 0.3 100 100 case_reveal_ancient_01
+button_press 0.3 0.3 100 100 generic_press_01
